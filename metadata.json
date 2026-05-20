@@ -1,0 +1,6 @@
+{
+  "name": "AfriShop",
+  "description": "Plateforme e-commerce cross-border Maroc → Niger & Afrique. Suivi en temps réel et panel d'administration complet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
